@@ -1,0 +1,40 @@
+@font-face {
+    font-family: "Federant";
+    src: url("Federant/Federant-Regular.ttf");
+}
+h1{color:brown;
+    font-family: "Federant";
+    font-size: xx-large;
+    text-decoration:dotted;
+    text-align: center;
+}
+ title{
+    color: rgb(65, 9, 9);
+    font-family: "Federant";
+    font-size: x-large;
+    text-align: center;
+}
+p {
+    color: beige;
+    font-family: "Federant";
+    font-size: large;
+    text-align: center;
+}
+body {
+background-image: url("../Images/016101810011.jpg");
+background-size: cover;
+}
+ul{
+    color: brown;
+    font-size: large;
+    font-family: "Federant";
+    text-align: center;
+    text-transform: uppercase;
+}
+
+a{
+    color: red;
+    text-decoration: underline;
+    background-color: rgb(65, 9, 9);
+    padding: 5px;
+}

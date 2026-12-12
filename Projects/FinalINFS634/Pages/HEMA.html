@@ -60,8 +60,9 @@
     </div>
 </nav>
     <div style="height: 20px;"></div>
-    <h1 class="text-center">An Athletic and Academic pursuit</h1>
-    <p class="text-center">In 2024, I had the pleasure of joining the vibrant community of Montreal.<br>Since then, I have dedicated myself to the pursuit of this passion and am proud to elucidate you on my </p>
+    <h1 id="page-heading" class="text-center"></h1>
+    <p class="text-center">- Fiore dei Liberi</p>
+    <p class="text-center">In 2024, I had the pleasure of joining the vibrant community of Montreal.Since then, I have learned new ways to approach the world both on and off the ring.<br> My current studies have me reading from sources including Fiore dei Liberi and the Lichtenhauer traditions.</p>
 <div> 
     <section id="Gallery">
             <div id="carouselExample" class="carousel slide">
@@ -134,5 +135,15 @@
     </div>
   </div>
 </section>
+  <script>
+    const headingMessages = [
+      "Prudence\n No creature sees better than me, the Lynx.\n And I always set tings in order with compas and measure.",
+      "Audacity\n There are none more than me, the Lion, to bring a daring heart,\n for I invite all to do battle.",
+      "Celerity\n I am the Tiger, so quick to run and turn that lightning from the sky cannot overtake me.",
+      "Fortitude\n I am the Elephant, and I carry a castle for my load.\n And I do not kneel or lose my footing."
+    ];
+    document.getElementById("page-heading").textContent =
+      headingMessages[Math.floor(Math.random() * headingMessages.length)];
+  </script>
 </body>
 </html>

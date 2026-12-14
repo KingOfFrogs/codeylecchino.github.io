@@ -15,3 +15,14 @@
 #page-heading {
     white-space: pre-line;
 }
+
+.pdf-container {
+    width: 100%;
+    max-width: 800px; /* Adjust to fit your layout */
+    height: 600px;    /* Must have a set height */
+    border: 1px solid #ccc;
+  }
+.pdf-container iframe {
+    border: none;
+  }
+

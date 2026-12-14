@@ -76,7 +76,19 @@
         </nav>
         <a class="nav-link" href="#item-2">Barista</a>
         <a class="nav-link" href="#item-3">Teaching Assistant</a>
+        <button type="button" class="btn btn-outline-primary" id="liveToastBtn">Employment CV</button>
 
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">Employment CV</strong>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">
+      <a href="../Assets/PDF/Employment CV W26.pdf" target="_blank" download="Employment CV W26.pdf">Download Employment CV</a>
+    </div>
+  </div>
+</div>"
         </nav>
       </nav>
     </nav>
@@ -107,5 +119,14 @@
     </div>
   </div>
 </div>
+<script>
+const toastTrigger = document.getElementById('liveToastBtn');
+const toastElement = document.getElementById('liveToast');
+
+if (toastTrigger && toastElement) {
+  const toast = bootstrap.Toast.getOrCreateInstance(toastElement);
+  toastTrigger.addEventListener('click', () => toast.show());
+}
+</script>
 </body>
 </html>

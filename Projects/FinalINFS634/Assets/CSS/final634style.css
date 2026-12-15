@@ -1,3 +1,15 @@
+.my-navbar {
+  background-color: #700707;
+  --bs-navbar-color: #F6F4F1;
+  --bs-navbar-hover-color: #F6F4F1;
+  --bs-navbar-active-color: #455D8C;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
+}
+body {
+    background-color: #F6F4F1;
+}
+
 .carousel-item {
     height: 750px;
 }
@@ -25,4 +37,9 @@
 .pdf-container iframe {
     border: none;
   }
+.scrollspy-example-2 {
+    position: relative;
+    height: 70vh;
+    overflow-y: auto;
+}
 

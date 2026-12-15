@@ -28,19 +28,19 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
 :root{
   /* Brand palette */
   --site-primary: #700707; /* EDIT: main brand colour; primary buttons, coloured links, backgrounds and component accents */
-  --site-primary-hover: #F6F4F1; /* EDIT: primary hover colour; hovered buttons and links */
-  --site-primary-active: #F2C53D; /* EDIT: pressed/selected primary button colour */
+  --site-primary-hover: #614848; /* EDIT: primary hover colour; hovered buttons and links */
+  --site-primary-active: #F6F4F1; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #F6F4F1; /* EDIT: secondary brand colour; secondary buttons and utility classes */
   --site-secondary-hover: #A62D2D; /* EDIT: hover state for secondary buttons and links */
   --site-secondary-active: #F2C53D; /* EDIT: pressed/selected secondary buttons */
-  --site-secondary-rgb: 100, 116, 139; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
+  --site-secondary-rgb: 246, 244, 241; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 
   /* Semantic colors â€” adjust to match your brand */
   --site-success: #198754; /* EDIT: success/confirmation status colour */
   --site-success-rgb: 25, 135, 84; /* EDIT: RGB channels matching success colour */
-  --site-info: #0dcaf0; /* EDIT: information status colour */
-  --site-info-rgb: 13, 202, 240; /* EDIT: RGB channels matching information colour */
+  --site-info: #F6F4F1; /* EDIT: information status colour */
+  --site-info-rgb: 246, 244, 241; /* EDIT: RGB channels matching information colour */
   --site-warning: #ffc107; /* EDIT: caution/warning status colour; check text contrast */
   --site-warning-rgb: 255, 193, 7; /* EDIT: RGB channels matching warning colour */
   --site-danger: #dc3545; /* EDIT: error/destructive-action status colour */
@@ -48,14 +48,14 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
 
   /* Backgrounds and text */
   --site-body-bg: #dbb6b6; /* EDIT: overall page background */
-  --site-surface: #ffffff; /* EDIT: cards, forms, modals and accordion backgrounds */
+  --site-surface: #F6F4F1; /* EDIT: cards, forms, modals and accordion backgrounds */
   --site-surface-muted: #f8fafc; /* EDIT: shaded sections, card headers, dropdown hover and footer */
   --site-text: #212529; /* EDIT: default paragraph/body and table text */
   --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
   --site-heading: #111827; /* EDIT: all heading text (h1â€“h6), navbar brand */
   --site-border: #dee2e6; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #e91c4c;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-link: #4D0505; /* EDIT: regular hyperlinks; usually follows primary brand colour */
+  --site-link-hover: #F6F4F1;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: "Faculty Glyphic", sans-serif; /* EDIT: body text font-family */
@@ -108,6 +108,12 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --bs-link-color-rgb: var(--site-primary-rgb);
   --bs-link-hover-color-rgb: var(--site-primary-rgb); /* EDIT HERE if hover colour differs from primary: use matching RGB triplet */
   --bs-focus-ring-color: var(--site-focus-ring);
+}
+.my-navbar {
+  background-color: #700707;
+  --bs-navbar-color: #F6F4F1;
+  --bs-navbar-hover-color: #F6F4F1;
+  --bs-navbar-active-color: #F6F4F1;
 }
 
 /* ========================================================================
@@ -173,7 +179,7 @@ button:focus-visible,
 }
 /* Filled primary button: text, background, border, hover, active and disabled states; brand colours use Section A. EDIT HERE: #fff label contrast. */
 .btn-primary {
-  --bs-btn-color: #fff;
+  --bs-btn-color: #700707;
   --bs-btn-bg: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
   --bs-btn-hover-color: #fff;
@@ -191,11 +197,11 @@ button:focus-visible,
 .btn-outline-primary {
   --bs-btn-color: var(--site-primary);
   --bs-btn-border-color: var(--site-primary);
-  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-color: #F6F4F1;
   --bs-btn-hover-bg: var(--site-primary-hover);
   --bs-btn-hover-border-color: var(--site-primary-hover);
   --bs-btn-focus-shadow-rgb: var(--site-primary-rgb);
-  --bs-btn-active-color: #fff;
+  --bs-btn-active-color: #F6F4F1;
   --bs-btn-active-bg: var(--site-primary-active);
   --bs-btn-active-border-color: var(--site-primary-active);
   --bs-btn-disabled-color: var(--site-primary);
@@ -204,13 +210,13 @@ button:focus-visible,
 }
 /* Filled secondary button: background/borders and interactive states; uses Section A. EDIT HERE: #fff label contrast. */
 .btn-secondary {
-  --bs-btn-color: #fff;
+  --bs-btn-color: #F6F4F1;
   --bs-btn-bg: var(--site-secondary);
   --bs-btn-border-color: var(--site-secondary);
-  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-color: #F6F4F1;
   --bs-btn-hover-bg: var(--site-secondary-hover);
   --bs-btn-hover-border-color: var(--site-secondary-hover);
-  --bs-btn-active-color: #fff;
+  --bs-btn-active-color: #F6F4F1;
   --bs-btn-active-bg: var(--site-secondary-active);
   --bs-btn-active-border-color: var(--site-secondary-active);
   --bs-btn-disabled-color: #fff;

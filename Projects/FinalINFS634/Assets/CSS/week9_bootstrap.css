@@ -32,7 +32,7 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-primary-active: #F6F4F1; /* EDIT: pressed/selected primary button colour */
   --site-primary-rgb: 100, 193, 66; /* EDIT: RGB channels matching --site-primary; opacity backgrounds, borders and focus effects */
   --site-secondary: #F6F4F1; /* EDIT: secondary brand colour; secondary buttons and utility classes */
-  --site-secondary-hover: #A62D2D; /* EDIT: hover state for secondary buttons and links */
+  --site-secondary-hover: #81A9F7; /* EDIT: hover state for secondary buttons and links */
   --site-secondary-active: #F2C53D; /* EDIT: pressed/selected secondary buttons */
   --site-secondary-rgb: 246, 244, 241; /* EDIT: RGB channels matching --site-secondary; translucent secondary utilities */
 

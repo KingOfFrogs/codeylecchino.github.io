@@ -6,9 +6,6 @@
   --bs-navbar-brand-color: #fff;
   --bs-navbar-brand-hover-color: #fff;
 }
-body {
-    background-color: #F6F4F1;
-}
 
 .carousel-item {
     height: 750px;
